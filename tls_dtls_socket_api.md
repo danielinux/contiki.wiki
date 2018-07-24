@@ -4,6 +4,7 @@ The TLS socket API is designed to create and manage a `tcp_socket` object, provi
 The context object used by the API is `struct uip_wolfssl_ctx`, which contains information about both the TCP connection and the status of the TLS session associated to the socket.
 
 === tls_socket_register
+
 To create a new context, a contiki application can use the following call:
 
 `struct uip_wolfssl_ctx *tls_socket_register(WOLFSSL_METHOD* method, struct process *p)`
