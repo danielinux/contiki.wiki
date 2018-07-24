@@ -21,7 +21,8 @@ The emulated node is now active and reachable through the tap0 interface.
 
 By default, the emulated node gets a link-local IPv6 address with prefix `fe80::/64`. Once the node is up it is possible to reach it through the newly created tap0 device.
 
-```ping -I tap0 fe80::206:98ff:fe00:232                                                                                                                        
+```
+$ ping -I tap0 fe80::206:98ff:fe00:232
 PING fe80::206:98ff:fe00:232(fe80::206:98ff:fe00:232) from fe80::1c4f:6ff:fe0b:8c67%tap0 tap0: 56 data bytes
 64 bytes from fe80::206:98ff:fe00:232%tap0: icmp_seq=1 ttl=64 time=0.073 ms
 64 bytes from fe80::206:98ff:fe00:232%tap0: icmp_seq=2 ttl=64 time=0.139 ms
@@ -40,7 +41,8 @@ A second site-local address is assigned to the node, with prefix `fd00::/64` and
 At this point specifying the interface is no longer required, as all packets towards the site-local address with prefix `fd00:0000:0000:0000` are routed through `tap0`.
 
 If the configuration is correct, it should be possible to reach the node using its site-local address:
-```ping fd00::206:98ff:fe00:232                                                                                                                               
+```
+$ ping fd00::206:98ff:fe00:232
 PING fd00::206:98ff:fe00:232(fd00::206:98ff:fe00:232) 56 data bytes
 64 bytes from fd00::206:98ff:fe00:232: icmp_seq=1 ttl=64 time=0.092 ms
 64 bytes from fd00::206:98ff:fe00:232: icmp_seq=2 ttl=64 time=0.170 ms
