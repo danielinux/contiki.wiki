@@ -53,7 +53,7 @@ PING fd00::206:98ff:fe00:232(fd00::206:98ff:fe00:232) 56 data bytes
 --- fd00::206:98ff:fe00:232 ping statistics ---
 5 packets transmitted, 5 received, 0% packet loss, time 4085ms
 rtt min/avg/max/mdev = 0.092/0.131/0.170/0.033 ms
-````
+```
 To test the HTTPS server, point your browser to the node's site-local address:
 
 `https://[fd00::206:98ff:fe00:232]/`
