@@ -18,6 +18,9 @@ unzip nrf5_iot_sdk_3288530.zip -d /path/to/sdk
 export NRF52_SDK_ROOT=/path/to/sdk
 ```
 
+More generic tools are needed to compile, flash and debug on the nRF52dk target. For the full list of prerequisites please see the [Readme file for the nRF52DK port](https://github.com/danielinux/contiki/tree/wolfssl/platform/nrf52dk/README.md)
+
+
 ## Compiling examples for nRF52
 
 In order to compile contiki examples for nRF52 platform, the following variable assignments must be added when invoking `make`:
