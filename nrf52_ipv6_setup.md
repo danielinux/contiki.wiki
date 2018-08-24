@@ -119,3 +119,5 @@ Another machine connected to the same LAN as the gateway can communicate with th
 ```
 $ route -6 add fd00:a::/64 gw 2001::f00:ba2
 ```
+
+More instructions available in the file [README-BLE-6LoWPAN.md](https://github.com/danielinux/contiki/tree/wolfssl/platform/nrf52dk/README-BLE-6LoWPAN.md)
