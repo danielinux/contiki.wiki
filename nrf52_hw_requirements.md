@@ -26,5 +26,25 @@ In order to compile contiki examples for nRF52 platform, the following variable 
 make TARGET=nrf52dk NRF52_SDK_ROOT=/path/to/nRF5x_SDK_0.9/
 ```
 
-Contiki examples using BLE as 6LoWPAN physical layer assumes that the [softdevice](../softdevice) binary blob is installed on the target. See the wiki page for more information about the softdevice installation.
+## Softdevice
+
+Contiki examples using BLE as 6LoWPAN physical layer assumes that the softdevice binary blob is installed on the target. To install the *softdevice* package on the target, use the following target from any examples directory:
+
+```
+make TARGET=nrf52dk NRF52_SDK_ROOT=/path/to/nRF5x_SDK_0.9/ softdevice.flash
+```
+
+The command will retrieve the binary firmware from the nRF52 SDK and flash it to its dedicated partition on the target
+
+## Flashing the firmware
+
+To flash the example firmware to the nRF52 flash partition, use the target name and the `.flash` suffix as makefile target:
+
+```
+make TARGET=nrf52dk NRF52_SDK_ROOT=/path/to/nRF5x_SDK_0.9/ hello-world.flash
+```
+
+## Running the firmware
+
+Once the firmware is uploaded and running on the nRF52 device, it should be possible to access a console using the built-in USB-ACM bridge. When the nRF52DK board is connected to the host using the microUSB port, it is possible to access the serial console from `/dev/ttyACM0`. The console serial settings are baudrate=38400, 8 bit for symbols, no parity, one stop bit.
 
