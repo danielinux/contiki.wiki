@@ -7,9 +7,7 @@
 * [TLS/DTLS socket API](tls_dtls_socket_api)
 * [Running TLS examples on emulated target **minimal-net**](run_minimal_net)
 * Running TLS examples on embedded target Nordic **nRF52**
-   * [Hardware requirements](nrf52_hw_requirements)
-   * [Toolchain](nrf52_toolchain)
-   * [SoftDevice](nrf52_softdevice)
+   * [nRF52dk requirements](nrf52_hw_requirements)
    * [IPv6 Network Setup](nrf52_ipv6_setup)
    * [Running the examples](run_nrf52)
 
