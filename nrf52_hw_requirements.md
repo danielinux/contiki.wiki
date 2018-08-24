@@ -1,4 +1,4 @@
-# Hardware requirements
+# Hardware and SDK requirements
 
 ## nRF52 development kit
 
